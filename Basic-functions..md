@@ -45,7 +45,7 @@ Example    e.g.; (
 ```
 DcWebhook.send_raw_embed(payload)
 Example    e.g.;
-DcWebhook.send_raw_embed({
+    ({
     "embeds": [
         {
         "title": "This is a Test title.",
