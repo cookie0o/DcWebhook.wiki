@@ -23,10 +23,9 @@ Your message  e.g.; Hello World!
 
 - Send a file to the Webhook   
 ```
-DcWebhook.send_File(r"*")
+DcWebhook.send_file(r"*")
 *:
 Your File  e.g.; C://your-folder/image.png
-# If this wont work use DcWebhook.send_file(r"*")
 ```
 
 - Send a embed to the Webhook
